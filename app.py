@@ -7,7 +7,13 @@ bai_xe = []
 
 
 def gui_xe(bien_so, loai, gio_vao):
-    pass
+    if len(bai_xe) >= SUC_CHUA:
+        return False
+    if loai not in GIA_CO_BAN:
+        return False
+    for xe in bai_xe:
+        if xe["bien_so"] == bien_so:
+            return False
 
 
 def xem_bai_xe():
